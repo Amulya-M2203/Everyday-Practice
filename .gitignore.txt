@@ -1,0 +1,17 @@
+# Microchip Studio / AVR
+Debug/
+Release/
+*.o
+*.d
+*.elf
+*.hex
+*.srec
+*.map
+*.lss
+
+# Visual Studio cache
+.vs/
+
+# temporary
+*.tmp
+*.log
